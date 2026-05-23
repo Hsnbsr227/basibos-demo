@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Başı Boş Dergi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <img src="logos/basibos_logo_2.png" alt="Başı Boş Logo">
+      </a>
+
+      <button class="mobile-menu-button" type="button" aria-label="Menüyü aç">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-menu">
+        <a href="sayilar.html">Sayılar</a>
+
+        <div class="menu-item has-dropdown">
+          <a href="hakkimizda.html">Hakkımızda</a>
+
+          <div class="dropdown-menu">
+            <a href="ekibimiz.html">Ekibimiz</a>
+          </div>
+        </div>
+
+        <a href="dukkanlar.html">Dükkanlar</a>
+        <a href="satin-al.html">Satın Al</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+
+      <div class="header-tools">
+          <div class="language-switcher">
+            <button class="tool-button language-button" type="button" aria-label="Dil seçimi">
+              TR
+            </button>
+
+            <div class="language-menu">
+              <button type="button" class="active" data-lang-option="tr">TR</button>
+              <button type="button" data-lang-option="en">EN</button>
+            </div>
+          </div>
+
+        <button class="tool-button" type="button" aria-label="Tema modu">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3a9 9 0 1 0 9 9c0-.4-.03-.79-.08-1.17A6.7 6.7 0 0 1 12.17 3H12Z"></path>
+          </svg>
+        </button>
+
+        <div class="search-tool">
+          <input type="search" placeholder="Arama yapın" aria-label="Arama yapın">
+
+          <button class="tool-button search-button" type="button" aria-label="Arama">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="10.8" cy="10.8" r="6.8"></circle>
+              <path d="m16 16 5 5"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-text">
+        <span class="hero-label">Sayı 3 • Mayıs - Haziran 2026</span>
+
+        <h1>Başı Boş</h1>
+
+        <p>
+          Göreceli, öznel ve tanımsız şeylerin yerini doldurmak için kullandığımız
+          “şey” kelimesini dosya konusu olarak seçtiğimiz bu sayımızda, her
+          yazarımız kendi içinden kopan şeyleri yazdı.
+        </p>
+
+        <div class="hero-actions">
+          <a href="satin-al.html" class="hero-button primary">Son Sayıyı İncele</a>
+          <a href="#sayilar" class="hero-button secondary">Tüm Sayılar</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img src="img/sayi3_cover.jpg" alt="Başı Boş Sayı 3">
+      </div>
+    </section>
+
+      <section class="stores-section" id="dukkanlar">
+  <div class="stores-inner">
+    <div class="stores-head">
+      <span class="section-label">Satış Noktaları</span>
+      <h2>Dükkanlar</h2>
+      <p>
+        Başı Boş’u seçili bağımsız kitapçılarda ve kültür mekanlarında
+        bulabilirsiniz.
+      </p>
+    </div>
+
+    <div class="stores-track" aria-label="Satış noktaları listesi">
+      <article class="store-card active">
+        <img src="store-picture/besiktas-mephisto.jfif" alt="Beşiktaş Mephisto">
+        <span>İstanbul</span>
+        <h3>Beşiktaş Mephisto</h3>
+        <p>Beşiktaş, İstanbul</p>
+      </article>
+
+      <article class="store-card">
+        <img src="store-picture/beyoglu-mephisto.jfif" alt="Beyoğlu Mephisto">
+        <span>İstanbul</span>
+        <h3>Beyoğlu Mephisto</h3>
+        <p>Beyoğlu, İstanbul</p>
+      </article>
+
+      <article class="store-card">
+        <img src="store-picture/kadikoy-mephisto.jfif" alt="Kadıköy Mephisto">
+        <span>İstanbul</span>
+        <h3>Kadıköy Mephisto</h3>
+        <p>Kadıköy, İstanbul</p>
+      </article>
+
+      <article class="store-card">
+        <img src="store-picture/uskudar-post-ofis.jfif" alt="Üsküdar Post Ofis">
+        <span>İstanbul</span>
+        <h3>Üsküdar Post Ofis</h3>
+        <p>Üsküdar, İstanbul</p>
+      </article>
+
+      <article class="store-card">
+        <img src="store-picture/bohem_kitap_selcuklu.png" alt="Bohem Kitap Selçuklu">
+        <span>Konya</span>
+        <h3>Bohem Kitap Selçuklu</h3>
+        <p>Selçuklu, Konya</p>
+      </article>
+
+      <article class="store-card">
+        <img src="store-picture/sevgi-sahaf-beyoglu.png" alt="Sevgi Sahaf Beyoğlu">
+        <span>İstanbul</span>
+        <h3>Sevgi Sahaf Beyoğlu</h3>
+        <p>Beyoğlu, İstanbul</p>
+      </article>
+    </div>
+
+    <div class="stores-bottom">
+      <div class="stores-dots">
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <a href="dukkanlar.html" class="stores-link">
+        Tüm Dükkanları Gör
+      </a>
+    </div>
+  </div>
+</section>
+
+
+    <section class="issues-section" id="sayilar">
+      <div class="issues-inner">
+        <div class="issues-intro">
+          <span class="section-label">Arşiv</span>
+          <h2>Sayılar</h2>
+          <p>
+            Başı Boş’un yayımlanan sayılarını inceleyin. Her sayı kendi dosya
+            konusu ve görsel diliyle ayrı bir iz bırakır.
+          </p>
+
+          <div class="slider-controls">
+            <button class="slider-button prev-button" type="button" aria-label="Önceki sayı">←</button>
+            <button class="slider-button next-button" type="button" aria-label="Sonraki sayı">→</button>
+          </div>
+
+          <a href="sayilar.html" class="issues-link">Tüm Sayılara Git</a>
+        </div>
+
+        <div class="issues-slider">
+          <article class="issue-card active">
+            <img src="img/sayi1_cover.jpg" alt="Başı Boş Sayı 1">
+
+            <div class="issue-info">
+              <span>Sayı 1 • Ocak 2025</span>
+              <h3>Anlamsızlık</h3>
+              <p>Derginin ilk sesi, bağımsız yayın tavrını okurla buluşturdu.</p>
+            </div>
+          </article>
+
+          <article class="issue-card">
+            <img src="img/sayi2_cover.jpg" alt="Başı Boş Sayı 2">
+
+            <div class="issue-info">
+              <span>Sayı 2 • Mart - Nisan 2026</span>
+              <h3>Kalbi Kırık Topraklar</h3>
+              <p>Şehir, hafıza ve kırılgan coğrafyalar etrafında şekillendi.</p>
+            </div>
+          </article>
+
+          <article class="issue-card">
+            <img src="img/sayi3_cover.jpg" alt="Başı Boş Sayı 3">
+
+            <div class="issue-info">
+              <span>Sayı 3 • Mayıs - Haziran 2026</span>
+              <h3>Şey</h3>
+              <p>Göreceli ve tanımsız kalan şeylerin peşinden giden yeni sayı.</p>
+            </div>
+          </article>
+
+          <div class="slider-dots">
+            <button class="dot active" type="button" aria-label="Sayı 1"></button>
+            <button class="dot" type="button" aria-label="Sayı 2"></button>
+            <button class="dot" type="button" aria-label="Sayı 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-preview" id="hakkimizda">
+  <div class="about-preview-inner">
+    <div class="about-preview-head">
+      <span class="section-label about-visual-label">Hakkımızda</span>
+      <h2 class="about-visual-title">Başı Boş</h2>
+    </div>
+
+    <div class="about-preview-copy">
+      <div class="about-tabs">
+        <button class="about-tab active" type="button" data-about-tab="about">
+          Hakkımızda
+        </button>
+
+        <button class="about-tab" type="button" data-about-tab="team">
+          Ekibimiz
+        </button>
+      </div>
+
+      <div class="about-panel active" data-about-panel="about">
+        <p>
+          Öyle bir sergi ki bu; içimizdeki dolmuşlukların serbest bırakıldığı,
+          boğazımıza kadar hissettiğimiz “kaç”ma hissinin giderek arttığı bir
+          doldurulmayan boşluk hissi. Başlar dolasın, zihinler hiç kapanmasın.
+        </p>
+
+        <p>
+          Başımızın boşluğunu, başınızın boşluğuna sunuyoruz. Kelimelerin canlı
+          olduğu, duyguların uykusundan uyandığı bağımsız bir fanzin alanı.
+        </p>
+
+        <a href="hakkimizda.html" class="about-preview-link">
+          Hakkımızda
+        </a>
+      </div>
+
+      <div class="about-panel" data-about-panel="team">
+        <p>
+          Başı Boş’un arkasındaki ekip; metinlere, görsellere ve bağımsız üretime
+          alan açan ortak bair yayın masasıdır.
+        </p>
+
+        <p>
+          Editörler, yazarlar, çizerler ve katkı sunan üreticilerle birlikte
+          büyüyen bu alanı yakında daha yakından tanıyabilirsiniz.
+        </p>
+
+        <a href="ekibimiz.html" class="about-preview-link">
+          Ekibimizi Tanıyın
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="submit-section" id="eser-gonder">
+  <div class="submit-card">
+    <span class="submit-label">Duyuru</span>
+
+    <h2>Eser alımı başladı</h2>
+
+    <p>
+      Eserlerinizi dergibasibos@gmail.com adresine gönderebilirsiniz.
+    </p>
+
+    <button class="submit-button submit-open" type="button">
+      Eser Gönder
+    </button>
+
+    <img class="submit-badge" src="logos/basibos_logo.jpg" alt="Başı Boş arması">
+
+  </div>
+</section>
+
+
+
+
+<section class="guestbook-section" id="yorumlar">
+  <div class="guestbook-inner">
+    <div class="guestbook-intro">
+      <span class="section-label">Ziyaretçi Defteri</span>
+      <h2>Yorumlar</h2>
+      <p>
+        Başı Boş hakkında düşüncelerinizi bırakın. Bu alan ileride gerçek
+        yorumlarla yaşayan bir okur defterine dönüşecek.
+      </p>
+
+      <div class="empty-comment">
+        Henüz yorum yok. İlk adımı siz atın.
+      </div>
+    </div>
+
+    <form class="guestbook-form">
+      <h3>Yorum Bırakın</h3>
+
+      <input type="text" placeholder="Adınız">
+
+      <textarea rows="6" placeholder="Yorumunuzu buraya yazın..."></textarea>
+
+      <button type="button">Yorumu Gönder</button>
+    </form>
+  </div>
+</section>
+
+  </main>
+
+  <div class="demo-notice" aria-hidden="true">
+  <div class="demo-notice-box">
+    <button class="demo-notice-close" type="button" aria-label="Bildirimi kapat">
+      ×
+    </button>
+
+    <span class="demo-notice-label">Demo Sürüm</span>
+
+    <h2>Başı Boş sitesi geliştirme aşamasındadır.</h2>
+
+    <p>
+      Bu sayfa Başı Boş için hazırlanan demo tasarımdır. İçerikler, sayfalar ve
+      bazı özellikler yayına hazırlık sürecinde değişebilir.
+    </p>
+
+    <button class="demo-notice-button" type="button">
+      Siteyi İncele
+    </button>
+  </div>
+</div>
+
+  <footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="logos/basibos_logo_2.png" alt="Başı Boş Logo">
+      <p>
+        Edebiyat, sanat ve şehir kültürüne dair bağımsız bir yayın alanı.
+      </p>
+    </div>
+
+    <div class="footer-column">
+      <h3>Kategoriler</h3>
+      <a href="sayilar.html">Edebiyat</a>
+      <a href="sayilar.html">Sanat</a>
+      <a href="sayilar.html">Kültür</a>
+      <a href="sayilar.html">Şehir Yaşamı</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>Hızlı Menü</h3>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="ekibimiz.html">Ekibimiz</a>
+      <a href="dukkanlar.html">Dükkanlar</a>
+      <a href="satin-al.html">Satın Al</a>
+      <a href="iletisim.html">İletişim</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>İletişim</h3>
+      <a href="mailto:dergibasibos@gmail.com">dergibasibos@gmail.com</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Başı Boş Magazine. Tüm hakları saklıdır.</p>
+  </div>
+</footer>
+
+    <div class="submit-modal" aria-hidden="true">
+        <div class="submit-modal-box">
+            <button class="submit-modal-close" type="button" aria-label="Kapat">
+             ×
+            </button>
+
+            <span class="section-label">Eser Gönder</span>
+
+            <h2>Dosyanızı e-posta ile gönderin</h2>
+
+            <p>
+             Şiir, öykü, deneme, fotoğraf ve illüstrasyon çalışmalarınızı aşağıdaki
+             adrese iletebilirsiniz.
+            </p>
+
+            <div class="mail-copy-row">
+             <span>dergibasibos@gmail.com</span>
+             <button class="copy-mail-button" type="button">Kopyala</button>
+            </div>
+        </div>
+    </div>  
+
+    <button class="back-to-top" type="button" aria-label="Yukarı çık">
+     <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 19V5"></path>
+        <path d="M5 12l7-7 7 7"></path>
+     </svg>
+    </button>
+
+    <div class="page-loader" aria-hidden="true">
+      <div class="page-loader-box">
+        <span></span>
+        <p>Yükleniyor</p>
+      </div>
+    </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
